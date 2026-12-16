@@ -2,6 +2,8 @@
 
 Interactive operational dashboard using fictional, aggregated visit counts. The sample contains no patient names, IDs, diagnoses tied to real people or sourced clinical records. It is not for clinical use.
 
+![Patient flow dashboard overview](screenshots/dashboard-overview.png)
+
 ## Open and run
 - [Open the interactive dashboard](https://nikitagulia.github.io/project-dashboard.html?project=healthcare-patient-flow-diagnostics).
 - Local preview: clone, run `python -m http.server 8000`, and visit `http://localhost:8000/dashboard/`; internet is required for the shared dashboard engine and Chart.js.
@@ -17,3 +19,5 @@ See `docs/DATA_MODEL.md` for a recommended star schema. Use one-to-many dimensio
 `data/sample.csv`, `dashboard/`, `dax/measures.dax`, `docs/DATA_MODEL.md`, `screenshots/`.
 
 **Author:** Nikita Gulia · **License:** educational sample only.
+
+The 20 synthetic aggregate rows represent 316 visits, 37.3 weighted average wait minutes, 12.1 weighted average stay hours and a 30.4% weighted 30-day return indicator. These are sample outputs only and are not clinical benchmarks.
