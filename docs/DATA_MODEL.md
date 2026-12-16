@@ -9,5 +9,7 @@
 
 Use one-to-many, single-direction relationships into the fact. Since the sample has aggregate rows, calculate weighted averages as `SUMX(FactVisitSummary, value * Visits) / SUM(Visits)`. See `dax/measures.dax`.
 
+For a quick Power BI model from the flat CSV (rename the imported table `Visits`), create `DimDate = CALENDAR(MIN(Visits[VisitDate]), MAX(Visits[VisitDate]))`, plus unique `DimDepartment` and `DimDiagnosis` tables using `DISTINCT(SELECTCOLUMNS(...))`. Relate each dimension one-to-many and single-direction to `Visits` on its matching field; use `DimDate[Date]` → `Visits[VisitDate]`.
+
 ## Safety
 All observations are invented and aggregated. The data are not clinical records and must not be used for diagnosis, treatment, staffing decisions or patient-level inference. In real dashboards, protect privacy, suppress small groups and obtain governance approval.

@@ -7,7 +7,7 @@ Interactive operational dashboard using fictional, aggregated visit counts. The 
 ## Open and run
 - [Open the interactive dashboard](https://nikitagulia.github.io/project-dashboard.html?project=healthcare-patient-flow-diagnostics).
 - Local preview: clone, run `python -m http.server 8000`, and visit `http://localhost:8000/dashboard/`; internet is required for the shared dashboard engine and Chart.js.
-- Import `data/sample.csv` into Power BI and use `dax/measures.dax` for equivalent measures.
+- Import `data/sample.csv` into Power BI, rename the table to `Visits`, and use `dax/measures.dax` for equivalent measures.
 
 ## Dashboard
 Department and diagnosis filters recalculate visit count, average wait, average stay and 30-day return rate. Charts show visit volume by department and date. The sample is synthetic and aggregated by visit date/category.
