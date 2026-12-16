@@ -5,7 +5,7 @@ Interactive operational dashboard using fictional, aggregated visit counts. The 
 ![Patient flow dashboard overview](screenshots/dashboard-overview.png)
 
 ## Open and run
-- [Open the interactive dashboard](https://nikitagulia.github.io/project-dashboard.html?project=healthcare-patient-flow-diagnostics).
+- [Open the interactive dashboard](https://nikitagulia.github.io/healthcare-patient-flow-diagnostics/dashboard/).
 - Local preview: clone, run `python -m http.server 8000`, and visit `http://localhost:8000/dashboard/`; internet is required for the shared dashboard engine and Chart.js.
 - Import `data/sample.csv` into Power BI, rename the table to `Visits`, and use `dax/measures.dax` for equivalent measures.
 
